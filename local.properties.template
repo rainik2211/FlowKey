@@ -1,0 +1,5 @@
+# Copy this file to local.properties and fill in your API key
+# local.properties is gitignored — never commit your key
+
+sdk.dir=/path/to/your/android/sdk
+CLAUDE_API_KEY=your_claude_api_key_here

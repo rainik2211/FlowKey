@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FlowKey</string>
+    <string name="ime_name">FlowKey Keyboard</string>
+    <string name="subtype_en_US">English (US)</string>
+    <string name="accessibility_service_name">FlowKey Screen Reader</string>
+    <string name="accessibility_service_description">FlowKey reads screen content to help you stay productive. It never reads passwords or secure fields.</string>
+    <string name="notification_listener_name">FlowKey Notification Reader</string>
+    <string name="widget_description">FlowKey daily priority digest</string>
+    <string name="notification_channel_name">FlowKey Agent</string>
+    <string name="notification_channel_description">Proactive reminders and task alerts from FlowKey</string>
+    <string name="foreground_service_notification">FlowKey agent is active</string>
+</resources>
